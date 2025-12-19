@@ -1,0 +1,16 @@
+# Buildozer & Android SDK/NDK
+.buildozer/
+.toolchains/
+bin/
+*.zip
+*.so
+*.dll
+*.exe
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtualenv
+venv*/
